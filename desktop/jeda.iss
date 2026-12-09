@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{1082FD0F-48C8-5E80-BCE4-155BC5E811A6}
 AppName=Jeda
 AppVersion={#AppVersion}
 AppVerName=Jeda {#AppVersion}
