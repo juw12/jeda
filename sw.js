@@ -1,6 +1,6 @@
 // Offline support: app shell cache-first, content network-first (so reviewed updates arrive quickly).
 
-const VERSION = 'jeda-v1.9.4';
+const VERSION = 'jeda-v1.9.4-art1';
 const SHELL = [
   './',
   'index.html',
@@ -39,6 +39,7 @@ const SHELL = [
   'js/world/greetings.js',
   'js/world/live.js',
   'js/world/avatar.js',
+  'assets/scene-review/Teratai.js',
   'js/world/nav.js',
   'js/world/life.js',
   'js/world/handheld.js',

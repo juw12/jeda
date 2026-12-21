@@ -6,6 +6,7 @@
 // for that place (e.g. kamen + selendang at a pura). Religion stays on the device (UU PDP).
 
 import * as THREE from '../../vendor/three.module.min.js';
+import { makeTeratai } from '../../assets/scene-review/Teratai.js';
 import { mat, box, cyl, sphere, cone } from './places.js';
 
 const SKIN = '#f1d9bf';
@@ -501,14 +502,8 @@ function makeProp(kind) {
       return { object: group, anchor: 'chest' };
     }
     case 'lotus': {
-      for (let i = 0; i < 6; i++) {
-        const angle = (i / 6) * Math.PI * 2;
-        const petal = cone(0.05, 0.16, i % 2 ? '#f6b8c9' : '#f9d4de', 5);
-        petal.position.set(Math.cos(angle) * 0.06, 0.05, Math.sin(angle) * 0.06);
-        petal.rotation.set(Math.sin(angle) * 0.5, 0, -Math.cos(angle) * 0.5);
-        group.add(petal);
-      }
-      group.add(atPos(sphere(0.04, '#f3d16b', 6), 0, 0.07, 0));
+      // Preserve the chest pivot and let the action driver lift the entire flower.
+      group.add(makeTeratai(THREE));
       group.position.set(0, 0.86, 0.47);
       return { object: group, anchor: 'chest' };
     }
