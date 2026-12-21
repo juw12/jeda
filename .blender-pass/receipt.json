@@ -1,0 +1,33 @@
+{
+  "blender": "5.3.1",
+  "inputs": {
+    ".blender-pass/manifest.json": "2aa9e9b5dbdfb1960317e0f6943eecf80bf35b6653521940ccfdc1a745637ee0",
+    "assets/scene-review/Teratai.blend": "70afc445292a023b570f475e6c41221a25186a5edc9cbff4898c567e4514d2de",
+    "assets/scene-review/Teratai.glb": "a385e62aeab1118b8529e5ff79f04da0ef7f71b52a2f97cb7f383a1fa10be28f",
+    "assets/scene-review/Teratai.js": "e377c89d97d0688cf1696a1a03a24f3e53dca46ffcdb79656f4ebc3accb7ac69",
+    "js/world/avatar.js": "27362b0f97a6bd25d2ad5c7566a0e115dc49fdd81ac2857c22ff416e314cb92e",
+    "js/world/dishes.js": "39ab43aa11ef8e3b5c8d69bac75bf9316bfaf5d33129862cdfd95662217dc8e8",
+    "js/world/engine.js": "09661e9a402eb334c55f2c415c57882309631d93f94ef39880b59e003f423912",
+    "js/world/handheld.js": "652f247319749bb6792b0715bdaf4d7182e8dc93727a5a9f76b29abd997c4b75",
+    "js/world/life.js": "b4ea5dda8425c0f74167e8d8f9eb17ca33b58e2847e1d5d57a323b04d78c1f2a",
+    "js/world/meal.js": "c627e28ce539ee38295de72b3d37963bfc73dbd7a115287eb44dc01a22c3dbe9",
+    "js/world/nav.js": "2fe5984a35c341f89c2c879c7cdf4377b37b68621faedba1323f797e9cd823a5",
+    "js/world/npc.js": "f8e47903c212725829a5d5fec4cb06cf92fc5b9f1be3b1355fea4a6b45415706",
+    "js/world/places.js": "992800cafab50eb854e1b1ae890af0630bf103dfafc6f8a437e768511bd6f99a",
+    "js/world/venues.js": "14e818a97b33847f49128935e1db917374f353ec42bdd8d3e3c1f52c0522843b",
+    "js/world/wonders.js": "7cb5c5790fdf9b2db8439afe88ff4093ccf645de81fdac5ea1ba1c74b06aeb7a"
+  },
+  "opened": {
+    "assets/scene-review/Teratai.blend": {
+      "mesh_objects": 5,
+      "triangles": 1124,
+      "vertices": 769
+    },
+    "assets/scene-review/Teratai.glb": {
+      "mesh_objects": 5,
+      "triangles": 1124,
+      "vertices": 769
+    }
+  },
+  "schema": 1
+}

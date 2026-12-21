@@ -1,0 +1,26 @@
+{
+  "imports": [],
+  "scenes": [
+    {
+      "products": [
+        "assets/scene-review/Teratai.js",
+        "assets/scene-review/Teratai.glb"
+      ],
+      "source": "assets/scene-review/Teratai.blend"
+    }
+  ],
+  "version": 1,
+  "watch": [
+    "js/world/avatar.js",
+    "js/world/dishes.js",
+    "js/world/engine.js",
+    "js/world/handheld.js",
+    "js/world/life.js",
+    "js/world/meal.js",
+    "js/world/nav.js",
+    "js/world/npc.js",
+    "js/world/places.js",
+    "js/world/venues.js",
+    "js/world/wonders.js"
+  ]
+}
